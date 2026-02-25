@@ -1,4 +1,4 @@
-# mini-project
+# BIOSKOP
 
 Link Linkedin: https://www.linkedin.com/in/muhammad-wildan-zulfahmi-195b913a5/
 
